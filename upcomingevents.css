@@ -1,0 +1,137 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background: #f9f9f9;
+    color: #333;
+}
+
+.events-section {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 2.5em;
+}
+
+h1 span {
+    color: #007bff;
+}
+
+.subtitle {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 30px;
+}
+
+.events-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    align-items: center;
+}
+
+.view-toggle button {
+    margin-left: 5px;
+    padding: 5px 10px;
+    border: 1px solid #007bff;
+    background: #fff;
+    cursor: pointer;
+}
+
+.view-toggle .active {
+    background: #007bff;
+    color: white;
+}
+
+.events-list {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.event-card {
+    display: flex;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.event-card img {
+    width: 200px;
+    height: auto;
+    object-fit: cover;
+}
+
+.event-content {
+    padding: 15px;
+    text-align: left;
+    flex: 1;
+}
+
+.event-content h2 {
+    font-size: 1.2em;
+    margin-bottom: 10px;
+}
+
+.event-date {
+    font-weight: bold;
+    color: #007bff;
+}
+
+.event-buttons {
+    margin-top: 15px;
+}
+
+.details-btn,
+.register-btn {
+    padding: 8px 12px;
+    border: none;
+    border-radius: 4px;
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.details-btn {
+    background: #28a745;
+    color: white;
+}
+
+.register-btn {
+    background: #007bff;
+    color: white;
+}
+
+.see-more {
+    margin-top: 30px;
+}
+
+.see-more button {
+    background: #007bff;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+
+/* Grid view */
+
+.events-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.events-grid .event-card {
+    flex-direction: column;
+}
+
+.events-grid .event-card img {
+    width: 100%;
+    height: 180px;
+}
